@@ -29,7 +29,7 @@ If you just want to run the application there are sample `.env` and `docker-comp
 
 ### Step 1: Install Docker
 Complete the following steps:
-1. Install Docker Engine by following the [official guide](https://code.visualstudio.com/docs/devcontainers/tutorial)
+1. Install Docker Engine by following the [official guide](https://docs.docker.com/engine/install/)
 1. Start the Docker service on your machine
 1. Verify that Docker is installed correctly and is running this command:
 
