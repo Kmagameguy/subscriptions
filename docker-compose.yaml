@@ -17,6 +17,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-subscriptions_user}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
       TIME_ZONE: ${TIME_ZONE:-America/New_York}
+      CURRENCY: ${CURRENCY:-}
     depends_on:
       postgres:
         condition: service_healthy
